@@ -96,6 +96,7 @@ Displaying data from user-defined (e.g. configured in the GitHub Action input pa
 Resources for keeping pinned gists updated.
 
 - [gist-box](https://github.com/JasonEtco/gist-box) - A helper class for updating single-file Gists.
+- [SpecStream](https://specstream.ai/data) : Live web data engine offering cited web search, clean URL extraction, and 25.9M+ structured CSV datasets across 182+ families and 56 native languages via REST API and MCP.
 
 ## Contribute
 
